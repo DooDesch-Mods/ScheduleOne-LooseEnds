@@ -84,7 +84,7 @@ namespace LooseEnds.Profiling
                     ppos = local.transform.position;
                     havePlayer = true;
                     PlayerCrimeData cd = local.CrimeData;
-                    if (cd != null) pursuit = cd.CurrentPursuitLevel.ToString();
+                    if (cd != null) pursuit = LooseEnds.Reaction.PursuitCompat.NameOf(cd);
                 }
             }
             catch (Exception e) { Core.Caught("snitch: local player state", e); }

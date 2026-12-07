@@ -92,10 +92,10 @@ namespace LooseEnds.Reaction
 
                 if (e.PendingUntil > 0f)
                 {
-                    PlayerCrimeData.EPursuitLevel level = Level(e.Killer);
-                    if (level != PlayerCrimeData.EPursuitLevel.None)
+                    int level = Level(e.Killer);
+                    if (level != PursuitCompat.None)
                     {
-                        Core.Log?.Msg($"[Memory] call by {ReactionDispatcher.SafeName(e.Witness)} CONNECTED - {ReactionDispatcher.SafeCode(e.Killer)} is {level}.");
+                        Core.Log?.Msg($"[Memory] call by {ReactionDispatcher.SafeName(e.Witness)} CONNECTED - {ReactionDispatcher.SafeCode(e.Killer)} is {PursuitCompat.Name(level)}.");
                         e.PendingUntil = -1f;
                     }
                     else if (now > e.PendingUntil)
@@ -108,7 +108,7 @@ namespace LooseEnds.Reaction
 
                 if (now - e.LastCall < RecallCooldownSeconds) continue;
                 if (!SafeConscious(e.Witness)) continue;
-                if (e.Killer.IsArrested || Level(e.Killer) != PlayerCrimeData.EPursuitLevel.None) continue;
+                if (e.Killer.IsArrested || Level(e.Killer) != PursuitCompat.None) continue;
                 if (!ReactionDispatcher.WitnessSeesKiller(e.Witness, e.Killer)) continue;
                 Call(e, now);
             }
@@ -140,10 +140,10 @@ namespace LooseEnds.Reaction
             catch (Exception ex) { Core.Failed("memory: start the recognition call", ex); }
         }
 
-        private static PlayerCrimeData.EPursuitLevel Level(Player p)
+        private static int Level(Player p)
         {
-            try { return p.CrimeData != null ? p.CrimeData.CurrentPursuitLevel : PlayerCrimeData.EPursuitLevel.None; }
-            catch (Exception e) { Core.Caught("memory: read pursuit level", e); return PlayerCrimeData.EPursuitLevel.None; }
+            try { return p.CrimeData != null ? PursuitCompat.Get(p.CrimeData) : PursuitCompat.None; }
+            catch (Exception e) { Core.Caught("memory: read pursuit level", e); return PursuitCompat.None; }
         }
 
         private static bool SafeConscious(NPC npc)

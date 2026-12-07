@@ -135,7 +135,7 @@ namespace LooseEnds.Debugging
             }
             string pursuit = "?";
             Player local = Player.Local;
-            if (local != null && local.CrimeData != null) pursuit = local.CrimeData.CurrentPursuitLevel.ToString();
+            if (local != null && local.CrimeData != null) pursuit = LooseEnds.Reaction.PursuitCompat.NameOf(local.CrimeData);
             Core.Log?.Msg($"[Dev] active={Core.WitnessStatus} server={Net.IsServer} coop={Net.IsCoop()} bodies={CorpseTracker.Count}"
                 + $" discovered={discovered} calling={calling} dispatched={dispatched} settled={settled}"
                 + $" carried={CorpseWeight.ActiveCount} checks={SightingScanner.LastChecks} pursuit={pursuit}"
