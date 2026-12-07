@@ -3,6 +3,11 @@
 All notable changes to Loose Ends are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.2.1] - 2026-12-07
+
+### Fixed
+- Ready for game update 0.4.8 (also runs on 0.4.7).
+
 ## [1.2.0] - 2026-10-24
 
 ### Changed
