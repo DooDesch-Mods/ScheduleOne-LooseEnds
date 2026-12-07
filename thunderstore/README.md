@@ -13,7 +13,7 @@
 ![S1API](https://img.shields.io/badge/S1API-required-orange)
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/loose-ends.svg)](https://polyfill.doomods.com/mod/loose-ends)
 
-[![MLVScan LooseEnds.dll](https://mlvscan.com/attestations/att_Ue4y9faLLmbfD7f5y6qc18NH/badge.svg)](https://mlvscan.com/attestations/att_Ue4y9faLLmbfD7f5y6qc18NH)
+[![MLVScan LooseEnds.dll](https://mlvscan.com/attestations/att_WiKlJCkvqtCjMSDEADnk0LJU/badge.svg)](https://mlvscan.com/attestations/att_WiKlJCkvqtCjMSDEADnk0LJU)
 
 ![A witness phones the police, officers walk to the body](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-LooseEnds/main/docs/img/header.jpg)
 
