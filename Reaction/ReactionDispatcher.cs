@@ -405,11 +405,11 @@ namespace LooseEnds.Reaction
                 return;
             }
 
-            PlayerCrimeData.EPursuitLevel level = (PlayerCrimeData.EPursuitLevel)Preferences.PursuitLevelInt;
+            int level = Preferences.PursuitLevelInt;
             try
             {
-                if ((int)crimeData.CurrentPursuitLevel < (int)level)
-                    crimeData.SetPursuitLevel(level);
+                if (PursuitCompat.Get(crimeData) < level)
+                    PursuitCompat.Set(crimeData, level);
             }
             catch (Exception e) { Core.Failed("dispatch: SetPursuitLevel", e); }
 
@@ -476,7 +476,7 @@ namespace LooseEnds.Reaction
         internal static string SafeName(NPC npc)
         {
             if (npc == null) return "nobody";
-            try { return npc.FullName; }
+            try { return DooDesch.Compat.GameCompat.NpcFullName(npc); }
             catch (Exception e) { Core.Caught("log: NPC name", e); return npc.GetInstanceID().ToString(); }
         }
     }

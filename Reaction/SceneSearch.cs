@@ -283,7 +283,7 @@ namespace LooseEnds.Reaction
                 try
                 {
                     if (pl == null || pl.IsArrested || pl.Health == null || !pl.Health.IsAlive) continue;
-                    if (pl.CrimeData == null || pl.CrimeData.CurrentPursuitLevel != PlayerCrimeData.EPursuitLevel.None) continue;
+                    if (pl.CrimeData == null || PursuitCompat.Get(pl.CrimeData) != PursuitCompat.None) continue;
                     if ((pl.transform.position - s.Center).sqrMagnitude > r2) continue;
                     foreach (PoliceOfficer o in officers)
                     {
@@ -308,7 +308,7 @@ namespace LooseEnds.Reaction
             {
                 PlayerCrimeData cd = suspect.CrimeData;
                 cd.RecordLastKnownPosition(true);
-                cd.SetPursuitLevel(PlayerCrimeData.EPursuitLevel.Investigating);
+                PursuitCompat.Set(cd, PursuitCompat.Investigating);
                 if (isKiller) cd.AddCrime(new DeadlyAssault(), 1);
                 officer.BeginFootPursuit_Networked(suspect.PlayerCode, true);
                 Core.Log?.Msg($"[Search] corpse={s.CorpseId}: {ReactionDispatcher.SafeCode(suspect)} is the suspect - " +
