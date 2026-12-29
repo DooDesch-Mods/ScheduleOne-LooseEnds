@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/looseends](https://support.doodesch.de/looseends).
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2948) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-LooseEnds/releases/latest).
+
 > **Hide your bodies, or face the heat.** In vanilla, police and citizens walk over a corpse like it
 > isn't there. Loose Ends makes living NPCs who actually *see* a dead body react - citizens call the
 > police, police enter the game's real **"Investigating"** pursuit - and makes carried corpses heavier,
