@@ -6,6 +6,8 @@ A MelonLoader (IL2CPP) mod for **Schedule I** that makes dead bodies actually ma
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2948) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/LooseEnds/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-LooseEnds/releases)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2948) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-LooseEnds/releases/latest).
+
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/loose-ends.svg)](https://polyfill.doomods.com/mod/loose-ends)
 
 [![MLVScan LooseEnds.dll](https://mlvscan.com/attestations/att_WiKlJCkvqtCjMSDEADnk0LJU/badge.svg)](https://mlvscan.com/attestations/att_WiKlJCkvqtCjMSDEADnk0LJU)
